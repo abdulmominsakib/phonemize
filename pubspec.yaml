@@ -1,9 +1,9 @@
 name: phonemize
 description: A fast, multilingual G2P (Grapheme-to-Phoneme) phonemization library for Dart. Supports English, Chinese, Japanese, and Korean.
 version: 1.0.0
-homepage: https://github.com/hans00/phonemize
-repository: https://github.com/hans00/phonemize.git
-issue_tracker: https://github.com/hans00/phonemize/issues
+homepage: https://github.com/abdulmominsakib/phonemize
+repository: https://github.com/abdulmominsakib/phonemize.git
+issue_tracker: https://github.com/abdulmominsakib/phonemize/issues
 
 environment:
   sdk: ^3.0.0
