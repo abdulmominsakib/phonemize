@@ -58,6 +58,8 @@ final phonemizer = Phonemizer(options: TokenizerOptions(format: "arpabet"));
 print(phonemizer.phonemize("Hello")); // HH AH0 L OW1
 ```
 
+## Credits
+
 This project is a Dart port of the original [phonemize](https://github.com/hans00/phonemize) JavaScript library. All phonetic rules and logic are derived from the original implementation.
 
 ## License
